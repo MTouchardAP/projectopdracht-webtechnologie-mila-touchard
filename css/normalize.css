@@ -1,0 +1,35 @@
+/* Box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Algemene instellingen */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Afbeeldingen */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Formulierelementen */
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Links */
+a {
+  color: inherit;
+}
