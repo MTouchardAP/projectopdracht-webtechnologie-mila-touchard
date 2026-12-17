@@ -1,0 +1,111 @@
+/* TERUGLINK */
+
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  margin-bottom: 25px;
+  color: #399fa6;
+}
+
+/* BADGE */
+
+.product-badge {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 8px 16px;
+  border: 1px solid #d77fa5;
+  border-radius: 30px;
+  background-color: #f9d8e6;
+  color: #292638;
+}
+
+/* PRODUCTTITEL EN PRIJS */
+
+.product-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.product-title h2 {
+  font-size: 1.5rem;
+}
+
+.product-price {
+  color: #399fa6;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* PRODUCTAFBEELDING */
+
+.product-figure {
+  margin-bottom: 45px;
+}
+
+.product-figure img {
+  width: 100%;
+  border: 1px solid #d6d3d8;
+  border-radius: 18px;
+}
+
+.product-figure figcaption {
+  margin-top: 12px;
+  color: #77727f;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* PRODUCTVERHAAL */
+
+.product-story {
+  margin-bottom: 45px;
+}
+
+.product-story h3,
+.product-specifications h3 {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+.product-story p {
+  line-height: 1.7;
+}
+
+/* SPECIFICATIES */
+
+.product-specifications {
+  margin-bottom: 45px;
+}
+
+.product-specifications table {
+  width: 100%;
+  border: 1px solid #292638;
+  border-radius: 18px;
+  border-spacing: 0;
+  overflow: hidden;
+}
+
+.product-specifications th,
+.product-specifications td {
+  padding: 16px 12px;
+  border-bottom: 1px dashed #d6d3d8;
+  text-align: left;
+}
+
+.product-specifications th {
+  font-weight: 600;
+}
+
+.product-specifications td {
+  text-align: right;
+}
+
+.product-specifications tr:last-child th,
+.product-specifications tr:last-child td {
+  border-bottom: none;
+}

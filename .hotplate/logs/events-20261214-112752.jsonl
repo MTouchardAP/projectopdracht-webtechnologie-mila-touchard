@@ -1,1 +1,36 @@
 {"ts":"2026-12-14T11:27:52.974Z","session":"20261214-112752","kind":"server_start","data":{"port":5500,"host":"0.0.0.0","root":"c:\\Users\\milat\\AP\\Webtechnologie\\project-opdracht\\projectopdracht-webtechnologie-mila-touchard","https":false,"live_reload":true}}
+{"ts":"2026-12-14T11:27:53.182Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/","status":200,"duration_ms":3}}
+{"ts":"2026-12-14T11:27:53.218Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":200,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:53.220Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":200,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:53.221Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/home.css","status":200,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:53.222Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/assets/auteur.jpg","status":404,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:53.302Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/assets/auteur.jpg","status":404,"duration_ms":1}}
+{"ts":"2026-12-14T11:27:53.368Z","session":"20261214-112752","kind":"ws_connect","data":{"client_id":"c0","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0","viewport":[1536,800]}}
+{"ts":"2026-12-14T11:27:53.375Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/favicon.ico","status":404,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:55.282Z","session":"20261214-112752","kind":"ws_disconnect","data":{"client_id":"c0"}}
+{"ts":"2026-12-14T11:27:59.080Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":1}}
+{"ts":"2026-12-14T11:27:59.112Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/assets/auteur.jpg","status":404,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:59.112Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:59.113Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:59.113Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/home.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:59.196Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/assets/auteur.jpg","status":404,"duration_ms":0}}
+{"ts":"2026-12-14T11:27:59.249Z","session":"20261214-112752","kind":"ws_connect","data":{"client_id":"c1","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0","viewport":[1536,800]}}
+{"ts":"2026-12-14T11:28:16.215Z","session":"20261214-112752","kind":"file_change","data":{"path":"css/normalize.css","ext":"css","change":"modify"}}
+{"ts":"2026-12-14T11:28:16.215Z","session":"20261214-112752","kind":"reload_trigger","data":{"path":"css/normalize.css","reload_type":"css"}}
+{"ts":"2026-12-14T11:28:16.221Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":200,"duration_ms":0}}
+{"ts":"2026-12-14T11:28:20.415Z","session":"20261214-112752","kind":"ws_disconnect","data":{"client_id":"c1"}}
+{"ts":"2026-12-14T11:28:20.419Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":1}}
+{"ts":"2026-12-14T11:28:20.431Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":200,"duration_ms":1}}
+{"ts":"2026-12-14T11:28:20.431Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/home.css","status":304,"duration_ms":1}}
+{"ts":"2026-12-14T11:28:20.432Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":1}}
+{"ts":"2026-12-14T11:28:20.433Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/assets/auteur.jpg","status":404,"duration_ms":0}}
+{"ts":"2026-12-14T11:28:20.661Z","session":"20261214-112752","kind":"ws_connect","data":{"client_id":"c2","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0","viewport":[1536,800]}}
+{"ts":"2026-12-14T11:28:32.974Z","session":"20261214-112752","kind":"file_change","data":{"path":"css/general.css","ext":"css","change":"modify"}}
+{"ts":"2026-12-14T11:28:32.974Z","session":"20261214-112752","kind":"reload_trigger","data":{"path":"css/general.css","reload_type":"css"}}
+{"ts":"2026-12-14T11:28:32.988Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":200,"duration_ms":6}}
+{"ts":"2026-12-14T11:28:48.987Z","session":"20261214-112752","kind":"file_change","data":{"path":"css/home.css","ext":"css","change":"modify"}}
+{"ts":"2026-12-14T11:28:48.987Z","session":"20261214-112752","kind":"reload_trigger","data":{"path":"css/home.css","reload_type":"css"}}
+{"ts":"2026-12-14T11:28:48.994Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/css/home.css","status":200,"duration_ms":1}}
+{"ts":"2026-12-14T11:28:50.000Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/assets/miku-sakura-dream.jpg","status":404,"duration_ms":0}}
+{"ts":"2026-12-14T11:28:50.002Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/assets/marin-shizuku-cosplay.jpg","status":404,"duration_ms":0}}
+{"ts":"2026-12-14T11:28:50.008Z","session":"20261214-112752","kind":"http_request","data":{"method":"GET","path":"/assets/miku-classic-stage.jpg","status":404,"duration_ms":0}}
