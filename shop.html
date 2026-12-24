@@ -8,13 +8,16 @@
     <link rel="stylesheet" href="css/normalize.css" />
     <link rel="stylesheet" href="css/general.css" />
     <link rel="stylesheet" href="css/shop.css" />
+    <script src="./javascript/shop.js" defer></script>
   </head>
 
   <body>
     <header class="site-header">
       <div class="header-container">
         <h1 class="logo">
-          <a href="index.html">FigureVerse</a>
+          <a href="index.html">
+            <img src="assets/logo.png" alt="FigureVerse - Home" />
+          </a>
         </h1>
 
         <nav class="main-nav">
@@ -31,21 +34,34 @@
         <h2>Vind jouw favoriete figurine</h2>
       </section>
 
-      <!-- Winkelmandje en wishlist -->
+      <!-- Winkelmandje en verlanglijst -->
       <aside class="shop-sidebar section-container">
         <section class="cart-section">
           <div class="aside-heading">
             <h3>Jouw winkelmandje</h3>
-            <span class="cart-count">0</span>
+            <span class="cart-count" aria-live="polite">0</span>
           </div>
 
-          <p class="empty-message">Je winkelmandje is momenteel leeg.</p>
+          <p class="empty-message">Je winkelmandje is leeg.</p>
+
+          <ul class="cart-items" aria-live="polite"></ul>
+
+          <div class="cart-subtotal">
+            <span>Subtotaal</span>
+            <span class="subtotal-price">€0,00</span>
+          </div>
+
+          <button class="checkout-button" type="button" disabled>
+            Afrekenen
+          </button>
         </section>
 
         <section class="wishlist-section">
           <h3>Verlanglijst</h3>
 
           <p class="empty-message">Je verlanglijst is momenteel leeg.</p>
+
+          <ul class="wishlist-items"></ul>
         </section>
       </aside>
 
@@ -55,13 +71,12 @@
 
         <div class="product-list">
           <!-- Product 1 -->
-          <article class="shop-product">
+          <article class="shop-product" data-id="sakura-miku">
             <a
-              href="product-miku-sakura.html"
+              href="product-sakura-miku.html"
               class="product-image image-sakura"
               aria-label="Bekijk Hatsune Miku Sakura Dream"
-            >
-            </a>
+            ></a>
 
             <div class="product-info">
               <div class="product-heading">
@@ -80,6 +95,7 @@
                 class="wishlist-button"
                 type="button"
                 aria-label="Toevoegen aan verlanglijst"
+                aria-pressed="false"
               >
                 ♡
               </button>
@@ -89,13 +105,12 @@
           </article>
 
           <!-- Product 2 -->
-          <article class="shop-product">
+          <article class="shop-product" data-id="shizuku-marin">
             <a
-              href="product-marin-shizuku.html"
+              href="product-shizuku-marin.html"
               class="product-image image-shizuku"
               aria-label="Bekijk Marin Kitagawa Shizuku Cosplay"
-            >
-            </a>
+            ></a>
 
             <div class="product-info">
               <div class="product-heading">
@@ -114,6 +129,7 @@
                 class="wishlist-button"
                 type="button"
                 aria-label="Toevoegen aan verlanglijst"
+                aria-pressed="false"
               >
                 ♡
               </button>
@@ -123,13 +139,12 @@
           </article>
 
           <!-- Product 3 -->
-          <article class="shop-product">
+          <article class="shop-product" data-id="classic-miku">
             <a
-              href="product-miku-classic.html"
+              href="product-classic-miku.html"
               class="product-image image-classic"
               aria-label="Bekijk Hatsune Miku Classic Stage"
-            >
-            </a>
+            ></a>
 
             <div class="product-info">
               <div class="product-heading">
@@ -148,6 +163,7 @@
                 class="wishlist-button"
                 type="button"
                 aria-label="Toevoegen aan verlanglijst"
+                aria-pressed="false"
               >
                 ♡
               </button>
@@ -157,13 +173,12 @@
           </article>
 
           <!-- Product 4 -->
-          <article class="shop-product">
+          <article class="shop-product" data-id="magical-miku">
             <a
-              href="product-miku-magical.html"
+              href="product-magical-miku.html"
               class="product-image image-magical"
               aria-label="Bekijk Hatsune Miku Magical Melody"
-            >
-            </a>
+            ></a>
 
             <div class="product-info">
               <div class="product-heading">
@@ -182,6 +197,7 @@
                 class="wishlist-button"
                 type="button"
                 aria-label="Toevoegen aan verlanglijst"
+                aria-pressed="false"
               >
                 ♡
               </button>
@@ -191,13 +207,12 @@
           </article>
 
           <!-- Product 5 -->
-          <article class="shop-product">
+          <article class="shop-product" data-id="school-marin">
             <a
-              href="product-marin-school.html"
+              href="product-school-marin.html"
               class="product-image image-school"
               aria-label="Bekijk Marin Kitagawa School Day"
-            >
-            </a>
+            ></a>
 
             <div class="product-info">
               <div class="product-heading">
@@ -216,6 +231,7 @@
                 class="wishlist-button"
                 type="button"
                 aria-label="Toevoegen aan verlanglijst"
+                aria-pressed="false"
               >
                 ♡
               </button>
@@ -225,13 +241,12 @@
           </article>
 
           <!-- Product 6 -->
-          <article class="shop-product">
+          <article class="shop-product" data-id="summer-marin">
             <a
               href="product-marin-summer.html"
               class="product-image image-summer"
               aria-label="Bekijk Marin Kitagawa Summer Style"
-            >
-            </a>
+            ></a>
 
             <div class="product-info">
               <div class="product-heading">
@@ -250,6 +265,7 @@
                 class="wishlist-button"
                 type="button"
                 aria-label="Toevoegen aan verlanglijst"
+                aria-pressed="false"
               >
                 ♡
               </button>
@@ -259,6 +275,36 @@
           </article>
         </div>
       </section>
+
+      <!-- Bestelling bevestigen -->
+      <dialog class="checkout-dialog">
+        <div class="dialog-heading">
+          <h2>Bestelling bevestigen</h2>
+
+          <button
+            class="dialog-close"
+            type="button"
+            aria-label="Dialoog sluiten"
+          >
+            ×
+          </button>
+        </div>
+
+        <div class="checkout-content">
+          <ul class="checkout-items"></ul>
+
+          <div class="checkout-total">
+            <span>Totaal</span>
+            <span class="checkout-total-price">€0,00</span>
+          </div>
+
+          <button class="place-order-button" type="button">
+            Bestelling plaatsen
+          </button>
+        </div>
+
+        <p class="order-confirmation" hidden>✓ Bestelling geplaatst!</p>
+      </dialog>
     </main>
 
     <footer class="site-footer">

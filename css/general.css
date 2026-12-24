@@ -1,37 +1,35 @@
 /* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap");
 
 /* KLEUREN */
 :root {
-    --background-color: #F8F5FA;
-    --text-color: #292638;
-    --primary-color: #65C9CE;
-    --secondary-color: #F2A9C6;
+  --background-color: #f8f5fa;
+  --text-color: #292638;
+  --primary-color: #65c9ce;
+  --secondary-color: #f2a9c6;
 
-    --white: #FFFFFF;
-    --light-purple: #EDE7F2;
-    --light-pink: #F9D8E6;
-    --dark-pink: #D77FA5;
-    --dark-turquoise: #399FA6;
+  --white: #ffffff;
+  --light-purple: #ede7f2;
+  --light-pink: #f9d8e6;
+  --dark-pink: #d77fa5;
+  --dark-turquoise: #399fa6;
 }
-
 
 /* ALGEMEEN */
 body {
-    background-color: var(--background-color);
-    color: var(--text-color);
-    font-family: 'Nunito', sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: "Nunito", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
 }
 
 h1,
 h2,
 h3,
 h4 {
-    font-family: 'Poppins', sans-serif;
-    line-height: 1.3;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.3;
 }
 
 h1,
@@ -39,96 +37,100 @@ h2,
 h3,
 h4,
 p {
-    margin-top: 0;
+  margin-top: 0;
 }
 
 a {
-    text-decoration: none;
+  text-decoration: none;
 }
-
 
 /* HEADER */
 .site-header {
-    background-color: var(--white);
-    border-bottom: 1px solid #E8E1EB;
+  background-color: var(--white);
+  border-bottom: 1px solid #e8e1eb;
 }
 
 .header-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
-    padding: 20px;
+  padding: 20px;
 }
 
 /* LOGO */
 .logo {
-    margin: 0;
-    font-size: 22px;
-    font-weight: 700;
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.logo img {
+  display: block;
+  max-width: 160px;
+  max-height: 50px;
+  width: auto;
+  height: auto;
 }
 
 .logo a {
-    color: var(--text-color);
+  color: var(--text-color);
 }
 
 /* NAVIGATIE */
 nav {
-    display: flex;
-    gap: 16px;
+  display: flex;
+  gap: 16px;
 }
 
 nav a {
-    color: var(--text-color);
-    font-weight: 700;
+  color: var(--text-color);
+  font-weight: 700;
 }
 
 nav a:hover {
-    color: var(--dark-turquoise);
+  color: var(--dark-turquoise);
 }
-
 
 /* ALGEMENE KNOP */
 .button {
-    display: inline-block;
+  display: inline-block;
 
-    padding: 12px 24px;
+  padding: 12px 24px;
 
-    background-color: var(--primary-color);
-    color: var(--text-color);
+  background-color: var(--primary-color);
+  color: var(--text-color);
 
-    border-radius: 30px;
+  border-radius: 30px;
 
-    font-weight: 800;
+  font-weight: 800;
 
-    transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .button:hover {
-    background-color: #B5E9EB;
+  background-color: #b5e9eb;
 }
-
 
 /* CONTAINER */
 .section-container {
-    width: 100%;
-    padding: 0 20px;
+  width: 100%;
+  padding: 0 20px;
 }
-
 
 /* FOOTER */
 .site-footer {
-    padding: 25px 20px;
+  padding: 25px 20px;
 
-    background-color: var(--white);
+  background-color: var(--white);
 
-    border-top: 1px dashed #D9D0DE;
+  border-top: 1px dashed #d9d0de;
 
-    text-align: center;
-    color: #625B70;
-    font-size: 14px;
+  text-align: center;
+  color: #625b70;
+  font-size: 14px;
 }
 
 .site-footer p {
-    margin: 0;
+  margin: 0;
 }

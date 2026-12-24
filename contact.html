@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | FigureVerse</title>
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+
+    <!-- Leaflet CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="javascript/contact.js" defer></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <h1 class="logo">
+          <a href="index.html">
+            <img src="assets/logo.png" alt="FigureVerse - Home" />
+          </a>
+        </h1>
+
+        <nav class="main-nav">
+          <a href="shop.html">Shop</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="contact-page">
+      <!-- Introductie -->
+      <section class="contact-intro section-container">
+        <p class="eyebrow">WE HELPEN JE GRAAG</p>
+        <h2>Neem contact met ons op</h2>
+      </section>
+
+      <div class="contact-layout section-container">
+        <!-- Kaart en winkelgegevens -->
+        <section class="store-location">
+          <div id="map" class="contact-map"></div>
+
+          <div class="store-info">
+            <p><strong>Adres:</strong> Animeplein 12, 2620 Hemiksem</p>
+
+            <p>
+              <strong>Openingsuren:</strong><br />
+              Maandag – vrijdag: 10:00–18:00<br />
+              Zaterdag: 10:00–17:00<br />
+              Zondag: gesloten
+            </p>
+          </div>
+        </section>
+
+        <!-- Contactformulier -->
+        <section class="contact-form-section">
+          <h2>Stuur een bericht</h2>
+
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name">Naam</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="recipient">Sturen naar</label>
+              <select id="recipient" name="recipient" required>
+                <option value="" selected disabled>
+                  Kies wie je wilt contacteren
+                </option>
+                <option value="websitebouwer">Websitebouwer</option>
+                <option value="winkelbeheerder">Winkelbeheerder</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Jouw bericht</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="7"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="submit-button">
+              Bericht versturen
+            </button>
+          </form>
+
+          <!-- Bevestiging -->
+          <section class="confirmation-message is-hidden">
+            <h2>Bericht verzonden.</h2>
+            <p>
+              Bedankt voor je bericht! We nemen zo snel mogelijk contact met je
+              op.
+            </p>
+          </section>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 FigureVerse – Alle rechten voorbehouden.</p>
+    </footer>
+  </body>
+</html>
