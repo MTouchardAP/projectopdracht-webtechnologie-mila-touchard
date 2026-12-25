@@ -5,15 +5,13 @@
 
 .eyebrow {
   display: inline-block;
-
   padding: 8px 14px;
 
-  border: 1px solid var(--primary-color);
+  border: 1px solid #65c9ce;
   border-radius: 30px;
 
-  background-color: var(--white);
-
-  color: var(--dark-turquoise);
+  background-color: #ffffff;
+  color: #399fa6;
 
   font-size: 12px;
   font-weight: 800;
@@ -36,7 +34,6 @@
 /* BEST VERKOCHTE PRODUCTEN */
 .best-sellers {
   padding: 35px 0 45px;
-
   border-top: 2px dashed #d9d0de;
 }
 
@@ -59,9 +56,8 @@
 
   padding: 15px;
 
-  background-color: var(--white);
-
-  border: 2px solid var(--text-color);
+  background-color: #ffffff;
+  border: 2px solid #292638;
   border-radius: 25px;
 }
 
@@ -74,22 +70,22 @@
 
   border-radius: 18px;
 
-  background-color: var(--light-purple);
+  background-color: #ede7f2;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
 
 .image-sakura {
-  background-image: url("../assets/miku-sakura-dream.jpg");
+  background-image: url("../assets/sakura-miku.png");
 }
 
 .image-shizuku {
-  background-image: url("../assets/marin-shizuku-cosplay.jpg");
+  background-image: url("../assets/shizuku-marin.png");
 }
 
 .image-classic {
-  background-image: url("../assets/miku-classic-stage.jpg");
+  background-image: url("../assets/classic-miku.png");
 }
 
 /* PRODUCTINFORMATIE */
@@ -101,17 +97,21 @@
 .product-heading {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 5px;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: nowrap;
 }
 
 .product-heading h3 {
+  flex: 1;
+  min-width: 0;
   margin-bottom: 10px;
   font-size: 14px;
 }
 
 .price {
-  color: var(--dark-turquoise);
+  flex-shrink: 0;
+  color: #399fa6;
   font-weight: 800;
   white-space: nowrap;
   margin: 0;
@@ -146,7 +146,7 @@
   width: 95px;
   height: 95px;
 
-  border: 2px solid var(--text-color);
+  border: 2px solid #292638;
   border-radius: 50%;
 
   object-fit: cover;
@@ -166,4 +166,126 @@
 .bio-description {
   margin: 0;
   color: #625b70;
+}
+
+/* DESKTOP */
+@media (min-width: 900px) {
+  /* INDELING VAN DE PAGINA */
+  main {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-areas:
+      "intro best"
+      "bio best";
+
+    column-gap: 45px;
+    row-gap: 35px;
+
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 35px 4%;
+  }
+
+  /* INTRO LINKS BOVENAAN */
+  .intro {
+    grid-area: intro;
+    padding: 30px 0;
+  }
+
+  .intro h2 {
+    font-size: 36px;
+  }
+
+  .intro-description {
+    line-height: 1.7;
+  }
+
+  /* PRODUCTEN RECHTS */
+  .best-sellers {
+    grid-area: best;
+    padding: 30px 0;
+    border-top: none;
+  }
+
+  .best-sellers h2 {
+    font-size: 24px;
+  }
+
+  .product-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .product-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  /* EERSTE PRODUCT IS GROTER */
+  .product-card:first-child {
+    grid-column: 1 / -1;
+
+    position: relative;
+    min-height: 285px;
+
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .product-card:first-child .product-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    border-radius: 0;
+    background-size: contain;
+  }
+
+  .product-card:first-child .product-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 15px;
+
+    background-color: rgba(255, 255, 255, 0.9);
+  }
+
+  /* TWEE KLEINERE PRODUCTEN */
+  .product-card:not(:first-child) .product-image {
+    width: 100%;
+    height: 220px;
+
+    background-size: contain;
+  }
+
+  .product-heading {
+    flex-wrap: wrap;
+  }
+
+  /* BIO LINKS ONDERAAN */
+  .bio {
+    grid-area: bio;
+
+    align-self: start;
+
+    padding: 25px;
+
+    background-color: #ffffff;
+
+    border: 2px solid #292638;
+    border-radius: 25px;
+  }
+
+  .bio .section-container {
+    width: 100%;
+    max-width: none;
+  }
 }

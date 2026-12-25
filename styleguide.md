@@ -6,14 +6,14 @@
 ## Situering
 
 ### Naam
+
 **FigureVerse**
 
 ### Omschrijving
+
 Welkom bij FigureVerse, dé plek voor fans die hun favoriete animepersonages een plaatsje in hun collectie willen geven! Ontdek zorgvuldig geselecteerde animefigurines van onder andere Hatsune Miku en Marin Kitagawa. Of je nu je eerste figurine koopt of je verzameling verder uitbreidt: bij FigureVerse vind je kleurrijke collectibles die elke plank een beetje magischer maken. Kies jouw favoriet en geef je collectie een kawaii upgrade!
 
 ## Producten
-
-> **Opmerking bij deze productfiches:** onderstaande producten zijn conceptuele webshopaanbiedingen voor deze schoolopdracht. De prijzen zijn voorgestelde verkoopprijzen en de specificaties zijn richtwaarden voor het ontwerp van de webshop, geen bevestigde gegevens van bestaande officiële releases. Pas ze aan zodra je een concreet figurinemodel kiest.
 
 ### 1. Hatsune Miku – Classic Stage
 
@@ -23,6 +23,7 @@ Haal de iconische Vocaloid-ster in huis met deze klassieke Hatsune Miku-figurine
 **Prijs:** €34,99
 
 **Specificaties:**
+
 - Personage: Hatsune Miku
 - Reeks: Vocaloid
 - Hoogte: ca. 18 cm
@@ -30,7 +31,7 @@ Haal de iconische Vocaloid-ster in huis met deze klassieke Hatsune Miku-figurine
 - Afwerking: Beschilderd, met glanzende details
 - Inclusief: Displayvoet
 
-**Bron afbeelding:** Nog toe te voegen. Gebruik een eigen foto, een zelfgemaakte afbeelding of een afbeelding met een licentie die hergebruik toestaat. Bewaar de gekozen afbeelding als `assets/miku-classic-stage.jpg` (500 × 500 px) en noteer hier de rechtstreekse bron-URL.
+**Bron afbeelding:** Gemini AI ![Gemini AI](assets/classic-miku.png)
 
 ### 2. Hatsune Miku – Sakura Dream
 
@@ -40,6 +41,7 @@ Breng een vleugje lente naar je collectie met Sakura Miku! Deze zachte roze uitv
 **Prijs:** €39,99
 
 **Specificaties:**
+
 - Personage: Hatsune Miku
 - Thema: Sakura / kersenbloesem
 - Hoogte: ca. 19 cm
@@ -47,7 +49,7 @@ Breng een vleugje lente naar je collectie met Sakura Miku! Deze zachte roze uitv
 - Kleuraccenten: Roze en wit
 - Inclusief: Displayvoet
 
-**Bron afbeelding:** Nog toe te voegen. Gebruik een eigen foto, een zelfgemaakte afbeelding of een afbeelding met een licentie die hergebruik toestaat. Bewaar de gekozen afbeelding als `assets/miku-sakura-dream.jpg` (500 × 500 px) en noteer hier de rechtstreekse bron-URL.
+**Bron afbeelding:** Gemini AI ![Gemini AI](assets/sakura-miku.png)
 
 ### 3. Hatsune Miku – Magical Melody
 
@@ -57,6 +59,7 @@ Geef je verzameling een speelse toets met Magical Melody Miku. Deze figurine hee
 **Prijs:** €44,99
 
 **Specificaties:**
+
 - Personage: Hatsune Miku
 - Thema: Muziek en magie
 - Hoogte: ca. 20 cm
@@ -64,16 +67,17 @@ Geef je verzameling een speelse toets met Magical Melody Miku. Deze figurine hee
 - Afwerking: Meerkleurig beschilderd
 - Inclusief: Displayvoet
 
-**Bron afbeelding:** Nog toe te voegen. Gebruik een eigen foto, een zelfgemaakte afbeelding of een afbeelding met een licentie die hergebruik toestaat. Bewaar de gekozen afbeelding als `assets/miku-magical-melody.jpg` (500 × 500 px) en noteer hier de rechtstreekse bron-URL.
+**Bron afbeelding:** Gemini AI ![Gemini AI](assets/magical-miku.png)
 
 ### 4. Marin Kitagawa – Shizuku Cosplay
 
 **Omschrijving:**  
-Marin Kitagawa schittert in haar cosplay als Shizuku uit *My Dress-Up Darling*. Deze figurine is een mooie keuze voor fans van de serie en van Marin haar passie voor cosplay. Het gedetailleerde kostuum maakt haar een opvallend stuk in je verzameling. Zet haar op een prominente plaats en geef je anime display een elegante, cosplay-geïnspireerde uitstraling.
+Marin Kitagawa schittert in haar cosplay als Shizuku uit _My Dress-Up Darling_. Deze figurine is een mooie keuze voor fans van de serie en van Marin haar passie voor cosplay. Het gedetailleerde kostuum maakt haar een opvallend stuk in je verzameling. Zet haar op een prominente plaats en geef je anime display een elegante, cosplay-geïnspireerde uitstraling.
 
 **Prijs:** €49,99
 
 **Specificaties:**
+
 - Personage: Marin Kitagawa
 - Serie: My Dress-Up Darling
 - Outfit: Shizuku Kuroe-cosplay
@@ -81,16 +85,17 @@ Marin Kitagawa schittert in haar cosplay als Shizuku uit *My Dress-Up Darling*. 
 - Materiaal: PVC en ABS
 - Inclusief: Displayvoet
 
-**Bron afbeelding:** Nog toe te voegen. Gebruik een eigen foto, een zelfgemaakte afbeelding of een afbeelding met een licentie die hergebruik toestaat. Bewaar de gekozen afbeelding als `assets/marin-shizuku-cosplay.jpg` (500 × 500 px) en noteer hier de rechtstreekse bron-URL.
+**Bron afbeelding:** Gemini AI ![Gemini AI](assets/shizuku-marin.png)
 
 ### 5. Marin Kitagawa – School Day
 
 **Omschrijving:**  
-Deze Marin Kitagawa-figurine toont haar in haar herkenbare schooloutfit. Het ontwerp heeft een casual uitstraling en past daardoor goed tussen andere figurines met opvallende cosplaykostuums. Dankzij het herkenbare personage is dit een fijne aanvulling voor fans van *My Dress-Up Darling*. Een subtiele maar leuke blikvanger voor je collectie.
+Deze Marin Kitagawa-figurine toont haar in haar herkenbare schooloutfit. Het ontwerp heeft een casual uitstraling en past daardoor goed tussen andere figurines met opvallende cosplaykostuums. Dankzij het herkenbare personage is dit een fijne aanvulling voor fans van _My Dress-Up Darling_. Een subtiele maar leuke blikvanger voor je collectie.
 
 **Prijs:** €32,99
 
 **Specificaties:**
+
 - Personage: Marin Kitagawa
 - Serie: My Dress-Up Darling
 - Outfit: Schooluniform
@@ -98,7 +103,7 @@ Deze Marin Kitagawa-figurine toont haar in haar herkenbare schooloutfit. Het ont
 - Materiaal: PVC en ABS
 - Inclusief: Displayvoet
 
-**Bron afbeelding:** Nog toe te voegen. Gebruik een eigen foto, een zelfgemaakte afbeelding of een afbeelding met een licentie die hergebruik toestaat. Bewaar de gekozen afbeelding als `assets/marin-school-day.jpg` (500 × 500 px) en noteer hier de rechtstreekse bron-URL.
+**Bron afbeelding:** Gemini AI ![Gemini AI](assets/school-marin.png)
 
 ### 6. Marin Kitagawa – Summer Style
 
@@ -108,6 +113,7 @@ Met haar zomerse outfit brengt Marin een vrolijke en ontspannen sfeer naar je co
 **Prijs:** €36,99
 
 **Specificaties:**
+
 - Personage: Marin Kitagawa
 - Serie: My Dress-Up Darling
 - Thema: Zomer
@@ -115,7 +121,7 @@ Met haar zomerse outfit brengt Marin een vrolijke en ontspannen sfeer naar je co
 - Materiaal: PVC en ABS
 - Inclusief: Displayvoet
 
-**Bron afbeelding:** Nog toe te voegen. Gebruik een eigen foto, een zelfgemaakte afbeelding of een afbeelding met een licentie die hergebruik toestaat. Bewaar de gekozen afbeelding als `assets/marin-summer-style.jpg` (500 × 500 px) en noteer hier de rechtstreekse bron-URL.
+**Bron afbeelding:** Gemini AI ![Gemini AI](assets/summer-marin.png)
 
 ### Uitgelicht product
 
@@ -128,7 +134,7 @@ Dit product krijgt op de webshop een opvallend label, zodat bezoekers meteen de 
 
 Ik ben Mila Touchard en ik studeer Graduaat Programmeren. Ik ben geïnteresseerd in technologie, computers en digitale toepassingen. In mijn vrije tijd hou ik me graag bezig met anime en gaming. Met FigureVerse combineer ik mijn interesse in anime met wat ik leer over het ontwerpen en ontwikkelen van websites.
 
-**Professionele foto:** Nog toe te voegen. Plaats een scherpe, goed belichte foto met een rustige achtergrond in de map `assets/`, bijvoorbeeld als `auteur.jpg`.
+**Professionele foto:**
 
 ## Styleguide
 
@@ -142,14 +148,15 @@ Gebruik afgeronde hoeken voor productkaarten en knoppen, voldoende witruimte en 
 
 De webshop gebruikt een **light theme**: een lichte achtergrond met donkere tekst en zachte pastelaccenten.
 
-| Kleurvariabele | Doel | Licht | Normaal | Donker |
-|---|---|---|---|---|
-| `background-color` | Achtergrond | `#FFFFFF` | `#F8F5FA` | `#EDE7F2` |
-| `text-color` | Tekst | `#625B70` | `#292638` | `#191624` |
-| `primary-color` | Knoppen en belangrijke acties | `#B5E9EB` | `#65C9CE` | `#399FA6` |
-| `secondary-color` | Accenten en decoratie | `#F9D8E6` | `#F2A9C6` | `#D77FA5` |
+| Kleurvariabele     | Doel                          | Licht     | Normaal   | Donker    |
+| ------------------ | ----------------------------- | --------- | --------- | --------- |
+| `background-color` | Achtergrond                   | `#FFFFFF` | `#F8F5FA` | `#EDE7F2` |
+| `text-color`       | Tekst                         | `#625B70` | `#292638` | `#191624` |
+| `primary-color`    | Knoppen en belangrijke acties | `#B5E9EB` | `#65C9CE` | `#399FA6` |
+| `secondary-color`  | Accenten en decoratie         | `#F9D8E6` | `#F2A9C6` | `#D77FA5` |
 
 **Gebruik van de kleuren:**
+
 - De achtergrondkleur zorgt voor een zachte, lichte basis.
 - De tekstkleur wordt gebruikt voor titels en gewone tekst. Kies de donkere tint voor voldoende leesbaarheid.
 - De primaire turquoise kleur wordt gebruikt voor knoppen, links en belangrijke acties.
@@ -166,7 +173,7 @@ Beide lettertypes zijn beschikbaar via [Google Fonts – Poppins](https://fonts.
 
 Het logo bestaat uit de naam **FigureVerse** in een rond, speels lettertype. Gebruik turquoise als hoofdkleur en roze voor kleine accenten. Kleine sterretjes, hartjes of sparkles kunnen het logo een kawaii-uitstraling geven.
 
-**Logo-bestand:** Nog te maken en op te slaan als `assets/logo.png`.
+**Logo-bestand:** Gemini AI ![Gemini AI](assets/logo.png)
 
 ---
 
@@ -180,5 +187,3 @@ Het logo bestaat uit de naam **FigureVerse** in een rond, speels lettertype. Geb
 - [ ] `marin-summer-style.jpg` – 500 × 500 px
 - [ ] `logo.png`
 - [ ] `auteur.jpg`
-
-**Let op:** voeg bij elke productafbeelding de echte bron-URL toe zodra je een afbeelding hebt gekozen. Gebruik geen willekeurige afbeeldingen van Google of webshops: controleer of je ze voor je schoolproject mag hergebruiken. De productnamen, prijzen en specificaties hierboven zijn voorstellen en moeten bij echte bestaande figurines gecontroleerd worden.

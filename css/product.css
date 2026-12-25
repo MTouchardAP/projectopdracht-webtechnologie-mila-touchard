@@ -1,16 +1,33 @@
 /* TERUGLINK */
 
 .back-link {
+  grid-area: back;
   display: inline-block;
   margin-top: 30px;
   margin-bottom: 25px;
   color: #399fa6;
 }
 
+/* PRODUCTINDELING */
+
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "back"
+    "figure"
+    "badge"
+    "title"
+    "story"
+    "specifications";
+}
+
 /* BADGE */
 
 .product-badge {
+  grid-area: badge;
   display: inline-block;
+  justify-self: start;
   margin-bottom: 20px;
   padding: 8px 16px;
   border: 1px solid #d77fa5;
@@ -22,6 +39,7 @@
 /* PRODUCTTITEL EN PRIJS */
 
 .product-title {
+  grid-area: title;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -44,11 +62,16 @@
 /* PRODUCTAFBEELDING */
 
 .product-figure {
-  margin-bottom: 45px;
+  grid-area: figure;
+  margin-bottom: 30px;
 }
 
 .product-figure img {
+  display: block;
   width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 0;
   border: 1px solid #d6d3d8;
   border-radius: 18px;
 }
@@ -63,6 +86,7 @@
 /* PRODUCTVERHAAL */
 
 .product-story {
+  grid-area: story;
   margin-bottom: 45px;
 }
 
@@ -79,6 +103,7 @@
 /* SPECIFICATIES */
 
 .product-specifications {
+  grid-area: specifications;
   margin-bottom: 45px;
 }
 
@@ -108,4 +133,32 @@
 .product-specifications tr:last-child th,
 .product-specifications tr:last-child td {
   border-bottom: none;
+}
+
+/* DESKTOP */
+
+@media (min-width: 768px) {
+  .product-detail {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "back back"
+      "figure badge"
+      "figure title"
+      "figure story"
+      "figure specifications";
+    column-gap: 40px;
+    align-items: start;
+  }
+
+  /* PRODUCTAFBEELDING LINKS */
+
+  .product-figure {
+    margin-bottom: 0;
+  }
+
+  /* PRODUCTINFORMATIE RECHTS */
+
+  .product-badge {
+    margin-bottom: 0;
+  }
 }
